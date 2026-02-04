@@ -1,14 +1,45 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html>
   <head>
     <meta charset="utf-8" />
-    <title>Hidden Letter</title>
-
- 
-    <script src="https://cdn.jsdelivr.net/npm/p5@1.9.3/lib/p5.js"></script>
-
-    <script src="sketch.js"></script>
+    <title>Unsent Letters</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
   </head>
+  <body>
+    <div class="about-trigger" id="aboutBtn">ABOUT</div>
 
-  <body style="margin:0; padding:0;"></body>
+    <div class="about" id="about">
+      <div class="about-card">
+        <div class="about-title">Unsent Letters</div>
+        <div class="about-text">
+This is a place to write letters you never sent. Maybe it’s something you wanted to say to someone but didn’t, or something that feels unnecessary to explain now. You can leave a message without a name, without a reason, and without finishing your thoughts.
+
+As you move your mouse or interact with the page, parts of the letters become visible for a short time and then fade away. The text doesn’t stay clear, and nothing is saved forever.
+
+<div class="about-title">Work by Jiaying Li</div>
+        </div>
+        <div class="about-close" id="closeAbout">close</div>
+      </div>
+    </div>
+
+    <div class="ui">
+      <div class="ui-inner">
+        <div class="row">
+          <input id="toInput" placeholder="To:" />
+          <input id="fromInput" placeholder="From:" />
+        </div>
+        <div class="row-bottom">
+          <textarea id="letterInput" placeholder="Write an unsent letter…"></textarea>
+          <button class="release" id="sendBtn">Release</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.9.3/lib/p5.min.js"></script>
+    <script src="ui.js"></script>
+    <script src="photos.js"></script>
+    <script src="snow.js"></script>
+    <script src="sketch.js"></script>
+  </body>
 </html>
